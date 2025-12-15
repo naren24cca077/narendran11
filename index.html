@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Box</title>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .search-box {
+            width: 500px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 14px 20px;
+            border-radius: 50px;
+            border: 1px solid #dcdcdc;
+            font-size: 16px;
+            outline: none;
+            box-shadow: 0 1px 6px rgba(32,33,36,.28);
+        }
+
+        .search-box button {
+            position: absolute;
+            right: 10px;
+            top: 7px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: none;
+            background: #4285f4;
+            color: white;
+            cursor: pointer;
+        }
+
+        .search-box button:hover {
+            background: #357ae8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FORM -->
+    <form 
+        class="search-box"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+    >
+        <input 
+            type="text"
+            name="user_search"
+            placeholder="Search..."
+            required
+        >
+        <button type="submit">Search</button>
+    </form>
+
+</body>
+</html>
