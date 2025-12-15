@@ -1,13 +1,75 @@
-<form 
-  action="https://formspree.io/f/xnqewxyz"
-  method="POST"
-  class="search-container"
->
-    <input
-      type="text"
-      name="search"
-      placeholder="Search..."
-      required
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Page</title>
+
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        .search-container {
+            width: 500px;
+            text-align: center;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 14px 20px;
+            font-size: 16px;
+            border-radius: 50px;
+            border: 1px solid #dcdcdc;
+            outline: none;
+            box-shadow: 0 1px 6px rgba(32,33,36,.28);
+        }
+
+        .search-btn {
+            margin-top: 15px;
+            padding: 10px 18px;
+            font-size: 14px;
+            border: none;
+            border-radius: 6px;
+            background-color: #4285f4;
+            color: white;
+            cursor: pointer;
+        }
+
+        .search-btn:hover {
+            background-color: #357ae8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FORM USING FORMSUBMIT -->
+    <form
+        class="search-container"
+        action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+        method="POST"
     >
-    <button type="submit">Search</button>
-</form>
+
+        <!-- USER INPUT -->
+        <input
+            type="text"
+            name="search_query"
+            class="search-box"
+            placeholder="Search..."
+            required
+        >
+
+        <!-- HIDDEN CONFIGURATION -->
+        <input type="hidden" name="_subject" value="New Search Input Received">
+        <input type="hidden" name="_captcha" value="false">
+
+        <button type="submit" class="search-btn">Search</button>
+
+    </form>
+
+</body>
+</html>
